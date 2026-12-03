@@ -1,0 +1,161 @@
+{
+  "cleaning": {
+    "raw": 53940,
+    "duplicates": 146,
+    "missing": 0,
+    "invalid_dimensions": 19,
+    "implausible_dimensions": 3,
+    "clean": 53772
+  },
+  "train": 43017,
+  "test": 10755,
+  "median_price": 2400.0,
+  "mean_price": 3938.4863193621127,
+  "carat_price_corr": 0.921462511959599,
+  "feature_importance": {
+    "y": 0.8626,
+    "carat": 0.0621,
+    "clarity": 0.03,
+    "x": 0.0253,
+    "color": 0.015,
+    "z": 0.0017,
+    "depth": 0.0013,
+    "cut": 0.0011,
+    "table": 0.0009
+  },
+  "best_model": "Random forest (log price)",
+  "best_model_test_mae_95ci": [
+    259.5389656611015,
+    276.9467580721172
+  ],
+  "random_split": {
+    "Median baseline": {
+      "cv_mae": 2814.444707906177,
+      "cv_sd": 16.307789455210184,
+      "mae": 2771.5362157136215,
+      "rmse": 4217.660534004874,
+      "r2": -0.14518580694606498,
+      "mape_pct": 109.64005220484532,
+      "median_ape_pct": 69.55087541233189,
+      "negative_predictions": 0
+    },
+    "Linear (raw price)": {
+      "cv_mae": 736.1213942279473,
+      "cv_sd": 5.345481133158938,
+      "mae": 726.5761077917656,
+      "rmse": 1121.8496928890063,
+      "r2": 0.9189781677927572,
+      "mape_pct": 38.50353936320706,
+      "median_ape_pct": 20.348391551917043,
+      "negative_predictions": 746
+    },
+    "Linear (log price)": {
+      "cv_mae": 415.82923133968694,
+      "cv_sd": 3.713465717010872,
+      "mae": 410.57604251595217,
+      "rmse": 782.8112553591453,
+      "r2": 0.9605500155872593,
+      "mape_pct": 10.580667084182727,
+      "median_ape_pct": 8.569064617109289,
+      "negative_predictions": 0
+    },
+    "Random forest (raw price)": {
+      "cv_mae": 280.2054297490614,
+      "cv_sd": 5.2258461980178925,
+      "mae": 268.68299406143734,
+      "rmse": 533.6636507120593,
+      "r2": 0.981665546943032,
+      "mape_pct": 6.6035041475095895,
+      "median_ape_pct": 4.47303220327915,
+      "negative_predictions": 0
+    },
+    "Random forest (log price)": {
+      "cv_mae": 279.70869682088045,
+      "cv_sd": 5.673712347891304,
+      "mae": 268.64271298070287,
+      "rmse": 537.3879116970692,
+      "r2": 0.9814087539319631,
+      "mape_pct": 6.490508941290038,
+      "median_ape_pct": 4.441037959230753,
+      "negative_predictions": 0
+    },
+    "Gradient boosting (log price)": {
+      "cv_mae": 273.0456388757464,
+      "cv_sd": 6.236338543719861,
+      "mae": 269.4523769994636,
+      "rmse": 532.1263474252441,
+      "r2": 0.9817710254343198,
+      "mape_pct": 6.515260740462008,
+      "median_ape_pct": 4.69568959406734,
+      "negative_predictions": 0
+    }
+  },
+  "grouped_split": {
+    "Median baseline": {
+      "cv_mae": 2820.2775698775695,
+      "cv_sd": 13.866874728013803,
+      "mae": 2746.3112001526424,
+      "rmse": 4189.168400467301,
+      "r2": -0.1317257705173247,
+      "mape_pct": 109.36911164772816,
+      "median_ape_pct": 70.19566736547868,
+      "negative_predictions": 0
+    },
+    "Linear (raw price)": {
+      "cv_mae": 735.3412065779357,
+      "cv_sd": 1.8293766635721969,
+      "mae": 742.0704882009579,
+      "rmse": 1125.3662047037692,
+      "r2": 0.9183279784607845,
+      "mape_pct": 39.204087078206726,
+      "median_ape_pct": 20.641802424764485,
+      "negative_predictions": 704
+    },
+    "Linear (log price)": {
+      "cv_mae": 417.9693111229988,
+      "cv_sd": 7.975074866058506,
+      "mae": 403.40288087369834,
+      "rmse": 791.0738168823402,
+      "r2": 0.9596429337045603,
+      "mape_pct": 10.324001440162158,
+      "median_ape_pct": 8.284245861724706,
+      "negative_predictions": 0
+    },
+    "Random forest (raw price)": {
+      "cv_mae": 292.3661846741975,
+      "cv_sd": 1.3069342455646251,
+      "mae": 276.58059775065084,
+      "rmse": 557.2242804475712,
+      "r2": 0.9799762399842781,
+      "mape_pct": 6.980374288120318,
+      "median_ape_pct": 4.8597822927392595,
+      "negative_predictions": 0
+    },
+    "Random forest (log price)": {
+      "cv_mae": 292.4146001877971,
+      "cv_sd": 1.1281468540395638,
+      "mae": 279.3370127683661,
+      "rmse": 569.7634252444558,
+      "r2": 0.9790649162873318,
+      "mape_pct": 6.887848698150723,
+      "median_ape_pct": 4.839278681887977,
+      "negative_predictions": 0
+    },
+    "Gradient boosting (log price)": {
+      "cv_mae": 277.3967649559515,
+      "cv_sd": 2.4469444313997992,
+      "mae": 269.3226718802734,
+      "rmse": 548.1739119702299,
+      "r2": 0.9806214046574365,
+      "mape_pct": 6.471285846012586,
+      "median_ape_pct": 4.705846989469857,
+      "negative_predictions": 0
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}
